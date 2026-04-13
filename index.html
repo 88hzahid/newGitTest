@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aurora — Crafted with Care</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#" class="logo">Aurora<span>.</span></a>
+      <nav>
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="btn btn-primary" id="themeToggle" aria-label="Toggle theme">Dark</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <h1 class="headline">
+          Build something <span class="gradient">beautiful</span>
+          <br />today.
+        </h1>
+        <p class="subhead">
+          A clean, modern starting point for your next idea. Fast, responsive,
+          and ready to grow with you.
+        </p>
+        <div class="cta">
+          <a href="#features" class="btn btn-primary">Get Started</a>
+          <a href="#about" class="btn btn-ghost">Learn more →</a>
+        </div>
+      </div>
+      <div class="hero-orb" aria-hidden="true"></div>
+    </section>
+
+    <section id="features" class="features">
+      <div class="container">
+        <h2 class="section-title">What makes it special</h2>
+        <div class="grid">
+          <div class="card">
+            <div class="card-icon">✦</div>
+            <h3>Fast by default</h3>
+            <p>No bloat, no fuss. Instant page loads on any device.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">◈</div>
+            <h3>Elegant design</h3>
+            <p>Thoughtful typography and spacing for a premium feel.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">❖</div>
+            <h3>Fully responsive</h3>
+            <p>Looks great on phones, tablets, and desktops alike.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="container about-inner">
+        <h2 class="section-title">Made for creators</h2>
+        <p>
+          Aurora is a minimalist template designed for people who care about
+          the details. Every pixel is placed with intention, every interaction
+          polished to feel right.
+        </p>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container contact-inner">
+        <h2 class="section-title">Say hello</h2>
+        <p>Have a question or want to work together? Drop us a line.</p>
+        <a href="mailto:hello@example.com" class="btn btn-primary">hello@example.com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Aurora. Crafted with care.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
